@@ -34,13 +34,11 @@ Focus on Core CS Concepts: OS, Networks, and Object-Oriented Programming.
 
 ### Semester 1 & 2
 Foundations of Computer Science.
-- **Web Development Basics** - Creating static websites using HTML5, CSS3, and basics of JavaScript.
-- **Algorithms & Data Structures** - Introduction to algorithms using pseudocode and time complexity analysis (Big O notation), followed by implementation in C (sorting, searching, dynamic data structures).
-- **Theoretical Foundations of CS** - Mathematical logic, set theory, Turing machines, and introduction to automata theory.
-- **Computer Architecture** - Digital logic design, logic gates, and CPU architecture simulations using MMLogic.
-- **Programming Basics** - First steps in coding using C programming language - starting with data types and variables, deep-diving into pointers & memory allocation later :)
-
----
+- **[Web Development Basics](./semester-02/web-development-basics)** - Creating static websites using HTML5, CSS3, and basics of JavaScript.
+- **[Algorithms & Data Structures](./semester-02/algorithms-and-data-structures)** - Introduction to algorithms using pseudocode and time complexity analysis (Big O notation), followed by implementation in C (sorting, searching, dynamic data structures).
+- **[Theoretical Foundations of CS](./semester-01/theoretical-foundations)** - Mathematical logic, set theory, Turing machines, and introduction to automata theory.
+- **[Computer Architecture](./semester-02/computer-architecture)** - Digital logic design, logic gates, and CPU architecture simulations using MMLogic.
+- **[Programming Basics](./semester-01/programming-basics)** - First steps in coding using C programming language - starting with data types and variables, deep-diving into pointers & memory allocation later :)
 
 ## 🛠 Tech Stack & Tools
 
